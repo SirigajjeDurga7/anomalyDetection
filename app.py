@@ -15,7 +15,7 @@ st.markdown("---")
 st.markdown("This application uses **Isolation Forest** to detect anomalies in air quality data.")
  
 # Load the trained model
-model_path = "D:\\17-2-26\\Isolation_forest_air_quality.pkl"
+model_path = "Isolation_forest_air_quality.pkl"
  
 try:
     model = joblib.load(model_path)
@@ -178,4 +178,5 @@ with tab3:
     - **Anomaly Score**: Lower scores indicate more anomalous behavior
     """)
  
+
  
